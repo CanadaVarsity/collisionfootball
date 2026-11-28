@@ -12,6 +12,10 @@ A tendency-to-practice compiler for football staffs: pair an opponent's tendenci
 
 The app runs entirely in the browser. Data saves to `localStorage` and can be exported as CSV or a JSON backup.
 
+## Deployment
+
+Every push to `main` builds the site and publishes `dist/` to GitHub Pages (`.github/workflows/deploy.yml`). The site lives at https://canadavarsity.github.io/collisionfootball/. One-time setup: in the repo's Settings → Pages, set **Source** to **GitHub Actions**.
+
 ## Development
 
 ```bash
